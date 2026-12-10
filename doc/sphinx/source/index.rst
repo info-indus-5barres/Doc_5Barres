@@ -11,6 +11,8 @@ Cette documentation décrit notre système 5 barres de dessin robotisé.
 Il est piloté par une Raspberry Pi sous ROS2 avec des moteurs Dynamixel.
 Auteurs : Amine ALAOUI, Samuel PERROT, Thomas ROUX.
 
+Cette ligne a été ajoutée par Samuel PERROT
+
 
 .. toctree::
    :maxdepth: 2
